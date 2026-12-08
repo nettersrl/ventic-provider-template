@@ -4,8 +4,8 @@
     "backend": {
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-backend.git",
       "path": ".build/sources/backend",
-      "version": "0.1.22",
-      "commit": "3a3ec1da56a73c1c52a3af3f6798ed966603c070"
+      "version": "0.1.23",
+      "commit": "5982dd4636acd381982deecc67e7b46bf24a6b5f"
     },
     "frontend": {
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-frontend.git",
