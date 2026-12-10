@@ -4,14 +4,14 @@
     "backend": {
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-backend.git",
       "path": ".build/sources/backend",
-      "version": "0.3.0",
-      "commit": "3d122d64bff5d09ab00f81176dc14ff4379b00a8"
+      "version": "0.3.1",
+      "commit": "b7b53f161437d94f5788ce6c46602cf83165ea50"
     },
     "frontend": {
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-frontend.git",
       "path": ".build/sources/frontend",
-      "version": "1.7.0",
-      "commit": "bde7b5e0b4e4b21d7ccc45267aa057453bbefb1f"
+      "version": "1.8.0",
+      "commit": "6d7ea4058b219a8a99f320e260a05bcffe8344e5"
     }
   },
   "common": {
@@ -20,10 +20,10 @@
   },
   "frontend_artifact": {
     "format_version": 1,
-    "version": "1.7.0",
-    "bundle_sha256": "ca22a15c71befe1e35c324b2fa4e9b39cc1004f039e8cd51b0e147bd8bd85b57",
-    "manifest_sha256": "1d0e9237c69d1aa8650e5f6bc29d91ad4cbb5017c2ac799120105d2333ad2f87",
-    "source_sha256": "9283eb5a72158af6f394bfb0d80e2fa17db30f456a7f3a835908fbe0853c9db8",
+    "version": "1.8.0",
+    "bundle_sha256": "109331c86f9a3fc192c257c484bbe787f0ba77da17b00ddd2d621e645deedcd0",
+    "manifest_sha256": "43adccbcc2dd719160f6807aa4bd9e4fb54328e70ef5ab12393fd05d3f90e4d3",
+    "source_sha256": "b6be189bba6acb48da9a819ee837475cdd676dba47199f668de1d89cd3c1bb53",
     "contracts": {
       "content_sha256": "31db949f194f34659030787177192d257bd838b7c4f5cac66db9094189280121",
       "format_version": 1,
@@ -33,9 +33,9 @@
     },
     "images": {},
     "browser_image": null,
-    "source_commit": "bde7b5e0b4e4b21d7ccc45267aa057453bbefb1f",
+    "source_commit": "6d7ea4058b219a8a99f320e260a05bcffe8344e5",
     "source_dirty": false,
     "source_repository": "https://gitlab.com/nettersrl/ventic/ventic-frontend.git",
-    "bundle_url": "https://gitlab.com/api/v4/projects/nettersrl%2Fventic%2Fventic-frontend/packages/generic/ventic-frontend/1.7.0-bde7b5e0b4e4b21d7ccc45267aa057453bbefb1f/frontend.tar.gz"
+    "bundle_url": "https://gitlab.com/api/v4/projects/nettersrl%2Fventic%2Fventic-frontend/packages/generic/ventic-frontend/1.8.0-6d7ea4058b219a8a99f320e260a05bcffe8344e5/frontend.tar.gz"
   }
 }
