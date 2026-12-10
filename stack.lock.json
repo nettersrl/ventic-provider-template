@@ -5,25 +5,25 @@
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-backend.git",
       "path": ".build/sources/backend",
       "version": "0.3.0",
-      "commit": "431959b3751c806676d18ebdaa51e6e6cb03ed53"
+      "commit": "3d122d64bff5d09ab00f81176dc14ff4379b00a8"
     },
     "frontend": {
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-frontend.git",
       "path": ".build/sources/frontend",
-      "version": "1.5.0",
-      "commit": "0985d545538fe1338d5f965da6cfa31a61be98df"
+      "version": "1.7.0",
+      "commit": "bde7b5e0b4e4b21d7ccc45267aa057453bbefb1f"
     }
   },
   "common": {
     "version": "2.1.0",
-    "commit": "a8fed5fefb398db2933e83ec7c81679d539682ce"
+    "commit": "b2a6cd1113ffcff0074852f5a1b151de9562b925"
   },
   "frontend_artifact": {
     "format_version": 1,
-    "version": "1.5.0",
-    "bundle_sha256": "b6e1425b17efa2f4ec0a0257b3b9da7382aeec616ef888d35378ca9421a0b577",
-    "manifest_sha256": "a0396465318c5902eb5f231d849d9dce1e4246df9d020b941b4a239c9139d8a7",
-    "source_sha256": "e348f7059279de098fd17f93b8bc67139915d8b06dfe404204697115a8019072",
+    "version": "1.7.0",
+    "bundle_sha256": "ca22a15c71befe1e35c324b2fa4e9b39cc1004f039e8cd51b0e147bd8bd85b57",
+    "manifest_sha256": "1d0e9237c69d1aa8650e5f6bc29d91ad4cbb5017c2ac799120105d2333ad2f87",
+    "source_sha256": "9283eb5a72158af6f394bfb0d80e2fa17db30f456a7f3a835908fbe0853c9db8",
     "contracts": {
       "content_sha256": "31db949f194f34659030787177192d257bd838b7c4f5cac66db9094189280121",
       "format_version": 1,
@@ -33,9 +33,9 @@
     },
     "images": {},
     "browser_image": null,
-    "source_commit": "0985d545538fe1338d5f965da6cfa31a61be98df",
+    "source_commit": "bde7b5e0b4e4b21d7ccc45267aa057453bbefb1f",
     "source_dirty": false,
     "source_repository": "https://gitlab.com/nettersrl/ventic/ventic-frontend.git",
-    "bundle_url": "https://gitlab.com/api/v4/projects/nettersrl%2Fventic%2Fventic-frontend/packages/generic/ventic-frontend/1.5.0-0985d545538fe1338d5f965da6cfa31a61be98df/frontend.tar.gz"
+    "bundle_url": "https://gitlab.com/api/v4/projects/nettersrl%2Fventic%2Fventic-frontend/packages/generic/ventic-frontend/1.7.0-bde7b5e0b4e4b21d7ccc45267aa057453bbefb1f/frontend.tar.gz"
   }
 }
