@@ -5,7 +5,7 @@
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-backend.git",
       "path": ".build/sources/backend",
       "version": "0.3.1",
-      "commit": "2df7558cdd0a4f78fbbe37a6381ec834bf9b8771"
+      "commit": "9ab5c1b8d4cf6a1353f226186507dc34cd919356"
     },
     "frontend": {
       "repository": "https://gitlab.com/nettersrl/ventic/ventic-frontend.git",
@@ -21,7 +21,7 @@
   "frontend_artifact": {
     "format_version": 1,
     "version": "1.8.2",
-    "bundle_sha256": "16353d82746f6a28a5d6ee69d412cf670c02c6e6ef1572f6811a8bf818ee07f1",
+    "bundle_sha256": "02cfe68301e83157d625cfa4a25d032b6627161a2e89612e257125052224946d",
     "manifest_sha256": "c840fd8a006a06ec3731bf7d16f5bdc77b46e2e907efd4069d9f7c3f1f016844",
     "source_sha256": "0914c91efb249b3c497629307f27d7dc5ec6a07f40c2658b8be9e9bcd2238630",
     "contracts": {
